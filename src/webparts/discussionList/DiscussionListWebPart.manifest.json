@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "10ac3571-5b53-4496-b084-a06eae509165",
+  "alias": "DiscussionListWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Other" },
+    "title": { "default": "Discussion List", "pt-BR": "Lista de Discussões" },
+    "description": {
+      "default": "Lists the topics of a Discussion Board and opens them for reading.",
+      "pt-BR": "Lista os tópicos de um Quadro de Discussão e permite abri-los para leitura."
+    },
+    "officeFabricIconFontName": "Chat",
+    "properties": {
+      "title": "Discussões",
+      "listTitle": "",
+      "top": 20,
+      "openMode": "panel"
+    }
+  }]
+}

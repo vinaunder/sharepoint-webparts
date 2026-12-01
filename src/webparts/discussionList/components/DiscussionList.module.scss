@@ -1,0 +1,96 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+@import '../../../shared/components/ListStyles';
+
+.discussionList {
+  @include web-part-root;
+
+  .title {
+    @include web-part-title;
+  }
+
+  .search {
+    @include search-box;
+  }
+
+  .resultCount {
+    margin: 0 0 8px 0;
+    font-size: 12px;
+    color: "[theme: neutralSecondary, default: #666666]";
+  }
+
+  .items {
+    @include item-list;
+  }
+
+  .itemTitle {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .itemLink {
+    @include item-link;
+  }
+
+  .meta {
+    @include meta;
+  }
+
+  .separator {
+    padding: 0 6px;
+  }
+}
+
+// Conteúdo do painel de leitura (renderizado em Layer, fora da raiz da Web Part).
+.detail {
+  color: "[theme: bodyText, default: #333333]";
+
+  .meta {
+    @include meta;
+    margin-bottom: 16px;
+  }
+
+  .separator {
+    padding: 0 6px;
+  }
+
+  .body {
+    @include rich-text;
+  }
+
+  .nativeLink {
+    display: inline-block;
+    margin: 16px 0;
+    color: "[theme: themePrimary, default: #0078d4]";
+
+    &:focus {
+      @include focus-ring;
+    }
+  }
+
+  .repliesHeading {
+    margin: 24px 0 8px 0;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .replies {
+    @include item-list;
+  }
+
+  .replyBody {
+    @include rich-text;
+    margin-top: 8px;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

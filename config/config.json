@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "discussion-list-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/discussionList/DiscussionListWebPart.js",
+          "manifest": "./src/webparts/discussionList/DiscussionListWebPart.manifest.json"
+        }
+      ]
+    },
+    "announcement-list-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/announcementList/AnnouncementListWebPart.js",
+          "manifest": "./src/webparts/announcementList/AnnouncementListWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SharedStrings": "lib/shared/loc/{locale}.js",
+    "DiscussionListWebPartStrings": "lib/webparts/discussionList/loc/{locale}.js",
+    "AnnouncementListWebPartStrings": "lib/webparts/announcementList/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sharepoint-componentes-client-side-solution",
+    "id": "e4d24963-4e6f-4eb2-b4a4-e3b5c77a80bd",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false
+  },
+  "paths": {
+    "zippedPackage": "solution/sharepoint-componentes.sppkg"
+  }
+}

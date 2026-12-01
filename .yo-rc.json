@@ -1,0 +1,12 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.10.0",
+    "libraryName": "sharepoint-componentes",
+    "libraryId": "ab89fc56-1aff-4279-8b8e-919a92d17d39",
+    "environment": "onprem19",
+    "packageManager": "npm",
+    "isCreatingSolution": true,
+    "componentType": "webpart",
+    "framework": "react"
+  }
+}

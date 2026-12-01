@@ -1,0 +1,28 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+lib
+lib-amd
+release
+solution
+temp
+*.sppkg
+
+# Coverage
+coverage
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea
+
+# Karma config gerado por `gulp test --initkarma`
+# (mantenha versionado se for customizado)

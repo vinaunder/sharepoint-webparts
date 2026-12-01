@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "9f269c16-0367-471c-9583-8528b85297ff",
+  "alias": "AnnouncementListWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Other" },
+    "title": { "default": "Announcement List", "pt-BR": "Lista de Comunicados" },
+    "description": {
+      "default": "Lists the items of an Announcements list and opens each one in full.",
+      "pt-BR": "Lista os comunicados de uma lista de Anúncios e permite abrir cada um na íntegra."
+    },
+    "officeFabricIconFontName": "Megaphone",
+    "properties": {
+      "title": "Comunicados",
+      "listTitle": "",
+      "top": 10,
+      "hideExpired": true,
+      "openMode": "panel"
+    }
+  }]
+}

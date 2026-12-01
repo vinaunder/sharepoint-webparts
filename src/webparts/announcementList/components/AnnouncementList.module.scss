@@ -1,0 +1,102 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+@import '../../../shared/components/ListStyles';
+
+@mixin badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.announcementList {
+  @include web-part-root;
+
+  .title {
+    @include web-part-title;
+  }
+
+  .items {
+    @include item-list;
+  }
+
+  .itemTitle {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .itemLink {
+    @include item-link;
+  }
+
+  .meta {
+    @include meta;
+  }
+
+  .separator {
+    padding: 0 6px;
+  }
+
+  .preview {
+    margin: 6px 0 0 0;
+    line-height: 1.4;
+  }
+}
+
+// O status sempre tem texto ("Expira em…" / "Expirado em…"); a cor é só reforço.
+.badgeExpires {
+  @include badge;
+  color: "[theme: bodyText, default: #333333]";
+  background-color: "[theme: neutralLighter, default: #f4f4f4]";
+  border-color: "[theme: neutralTertiary, default: #a6a6a6]";
+}
+
+.badgeExpired {
+  @include badge;
+  color: "[theme: errorText, default: #a80000]";
+  background-color: "[theme: neutralLighter, default: #f4f4f4]";
+  border-color: "[theme: errorText, default: #a80000]";
+}
+
+// Conteúdo do painel (renderizado em Layer, fora da raiz da Web Part).
+.detail {
+  color: "[theme: bodyText, default: #333333]";
+
+  .meta {
+    @include meta;
+    margin-bottom: 8px;
+  }
+
+  .separator {
+    padding: 0 6px;
+  }
+
+  .body {
+    @include rich-text;
+    margin-top: 16px;
+  }
+
+  .nativeLink {
+    display: inline-block;
+    margin: 16px 0;
+    color: "[theme: themePrimary, default: #0078d4]";
+
+    &:focus {
+      @include focus-ring;
+    }
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

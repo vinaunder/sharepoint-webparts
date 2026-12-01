@@ -1,0 +1,124 @@
+// Partial compartilhado pelos módulos SCSS das duas Web Parts.
+// Somente tokens de tema (com fallback legível) — nunca cores fixas diretamente.
+
+@mixin focus-ring {
+  outline-width: 2px;
+  outline-style: solid;
+  outline-color: "[theme: themePrimary, default: #0078d4]";
+  outline-offset: 2px;
+}
+
+@mixin web-part-root {
+  font-size: 14px;
+  color: "[theme: bodyText, default: #333333]";
+  background-color: "[theme: white, default: #ffffff]";
+}
+
+@mixin web-part-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 300;
+  color: "[theme: bodyText, default: #333333]";
+}
+
+@mixin search-box {
+  margin-bottom: 12px;
+
+  label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;
+    padding: 6px 8px;
+    font-size: 14px;
+    color: "[theme: bodyText, default: #333333]";
+    background-color: "[theme: white, default: #ffffff]";
+    border-width: 1px;
+    border-style: solid;
+    border-color: "[theme: neutralTertiary, default: #a6a6a6]";
+
+    &:focus {
+      @include focus-ring;
+      border-color: "[theme: themePrimary, default: #0078d4]";
+    }
+  }
+}
+
+@mixin item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  > li {
+    padding: 12px 0;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: "[theme: neutralLight, default: #eaeaea]";
+  }
+}
+
+// Botão/link de abertura que carrega o título do item.
+@mixin item-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  color: "[theme: themePrimary, default: #0078d4]";
+
+  &:hover {
+    text-decoration: underline;
+    color: "[theme: themeDark, default: #005a9e]";
+  }
+
+  &:focus {
+    @include focus-ring;
+  }
+}
+
+@mixin meta {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: "[theme: neutralSecondary, default: #666666]";
+}
+
+@mixin rich-text {
+  line-height: 1.5;
+  word-wrap: break-word;
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  table {
+    border-collapse: collapse;
+    max-width: 100%;
+  }
+
+  td, th {
+    padding: 4px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: "[theme: neutralLight, default: #eaeaea]";
+  }
+
+  a {
+    color: "[theme: themePrimary, default: #0078d4]";
+
+    &:focus {
+      @include focus-ring;
+    }
+  }
+}
